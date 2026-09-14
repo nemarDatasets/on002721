@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
   "title": "An EEG dataset recorded during affective music listening",
-  "description": "This dataset comprises unprocessed EEG recordings from 31 healthy adult participants (age 18-66) listening to 40 music clips of varying emotional content, collected to investigate neural correlates of music-induced emotion. The study included 6 recording runs per participant: two resting-state runs and four runs containing 10 music listening trials each. EEG data were sampled at 1 kHz with 20-second recordings per participant per music clip (12-second clip duration), accompanied by participants' self-reported emotional responses. This dataset accompanies the publication by Daly et al. (2018) and has been analysed in Daly et al. (2014; 2015a; 2015b).",
-  "methods_description": "EEG data were collected from 31 participants (age range 18-66, 18 female) during listening to 40 music clips (12 s duration each) selected from film scores to target a range of emotional states. The experimental paradigm consisted of 6 runs: two resting-state runs (300 s each, participants instructed to sit still) and four runs containing 10 music listening trials each. EEG sampling rate was 1 kHz with 20-second recordings per clip. Participants rated induced emotional responses to each stimulus. The musical stimuli were taken from Eerola & Vuoskoski's emotion in music study (Stimuli set 1). Further methodological details are available in the associated publications (Daly et al. 2014, 2015a, 2015b, 2018).",
+  "description": "This dataset contains raw EEG recordings from 31 healthy adult participants who listened to 40 music clips of 12 seconds each, selected to evoke a range of emotional states. The study aimed to identify neural correlates of music-induced emotion, combining EEG signals with participants' self-reported emotional responses. Data were collected as part of the Brain-Computer Music Interface for Monitoring and Inducing Affective States (BCMI-MIdAS) project.",
+  "methods_description": "EEG data were recorded at a sampling rate of 1 kHz from 31 participants (age range 18-66, 18 female) across six runs: two resting-state runs (300 s each) and four music-listening runs comprising 10 trials each, with music clips derived from film score excerpts (Eerola & Vuoskoski stimuli set 1).",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -20,43 +20,27 @@
       "term": "EEG"
     },
     {
-      "term": "emotion recognition"
+      "term": "music"
     },
     {
-      "term": "music listening"
+      "term": "Emotions",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
     },
     {
       "term": "affective states"
     },
     {
+      "term": "brain-computer interface"
+    },
+    {
       "term": "neural correlates"
-    },
-    {
-      "term": "music-induced emotion"
-    },
-    {
-      "term": "film scores"
-    },
-    {
-      "term": "resting state"
-    },
-    {
-      "term": "BCMI-MIdAS"
     }
   ],
   "related_identifiers": [
     {
-      "identifier": "10.18112/openneuro.ds002721.v1.0.2",
-      "identifier_type": "DOI",
-      "relation_type": "IsIdenticalTo"
-    },
-    {
       "identifier": "https://github.com/nemarDatasets/on002721",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on002721",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -68,27 +52,32 @@
     {
       "identifier": "10.1016/j.neulet.2014.05.003",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1109/EMBC.2014.6944647",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.1016/j.bandc.2015.08.003",
       "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "10.1038/sdata.2018.203",
-      "identifier_type": "DOI",
-      "relation_type": "IsDescribedBy"
+      "relation_type": "References"
     },
     {
       "identifier": "10.38119/openneuro.ds002721",
       "identifier_type": "DOI",
       "relation_type": "IsIdenticalTo"
+    },
+    {
+      "identifier": "10.18112/openneuro.ds002721.v1.0.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on002721",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -106,7 +95,7 @@
     "eeg"
   ],
   "sizes": [
-    "3.6 GB (187 files)"
+    "3.35 GB (187 files)"
   ],
   "formats": [
     ".edf",
@@ -117,5 +106,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "d60464efe07d35150acfc55dc2a63f6c15e5995293c2ba5331562b8a36de39c2"
+  "source_hash": "16fabb9fca173ed713e6285e9256433b847798b9229bae1521e7847e0f4cabf5"
 }

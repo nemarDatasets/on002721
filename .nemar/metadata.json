@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "An EEG dataset recorded during affective music listening",
-  "description": "This dataset contains raw EEG recordings from 31 healthy adult participants who listened to 40 music clips of 12 seconds each, selected to evoke a range of emotional states. The study aimed to identify neural correlates of music-induced emotion, combining EEG signals with participants' self-reported emotional responses. Data were collected as part of the Brain-Computer Music Interface for Monitoring and Inducing Affective States (BCMI-MIdAS) project.",
-  "methods_description": "EEG data were recorded at a sampling rate of 1 kHz from 31 participants (age range 18-66, 18 female) across six runs: two resting-state runs (300 s each) and four music-listening runs comprising 10 trials each, with music clips derived from film score excerpts (Eerola & Vuoskoski stimuli set 1).",
+  "description": "EEG recordings from 31 healthy adults who listened to 40 twelve-second film-score music clips chosen to induce a range of emotional states. The dataset includes unprocessed EEG at 1 kHz, resting-state runs, and participants' self-reported induced emotional responses. It supports investigation of the neural correlates of music-induced emotion and was collected within the BCMI-MIdAS project.",
+  "methods_description": "Six EEG runs per participant: resting-state runs of 300 s at the start and end, and four runs of 10 music-listening trials each. Stimuli were 12 s film-score excerpts from Eerola & Vuoskoski stimulus set 1, rated for induced emotion. EEG was sampled at 1 kHz.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -23,19 +23,19 @@
       "term": "music"
     },
     {
-      "term": "Emotions",
+      "term": "Emotion-Focused Therapy",
       "subject_scheme": "MeSH",
       "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004644"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000071441"
     },
     {
       "term": "affective states"
     },
     {
-      "term": "brain-computer interface"
+      "term": "music listening"
     },
     {
-      "term": "neural correlates"
+      "term": "brain-computer music interface"
     }
   ],
   "related_identifiers": [
